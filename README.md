@@ -12,7 +12,7 @@ Actionbook is an AI agent in your browser. It reads data behind your logins,<br>
 
 ## Meet the New Actionbook
 
-Actionbook now ships as an AI agent in your Chrome side panel. It works beside you on the page you are on, reads data behind your logins, and delivers finished work, not answers: a sourced report, a clean CSV, or ready-to-send drafts. When a task works the way you want, save it as a Recipe and run it again with new inputs.
+Actionbook now ships as an AI agent in your Chrome side panel. It works beside you on the page you are on, reads data behind your logins, and delivers finished work, not answers: a sourced report, a clean CSV, or ready-to-send drafts. When a task works the way you want, save it as a Play and run it again with new inputs.
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/actionbook/bebchpafpemheedhcdabookaifcijmfo?utm_source=github&utm_medium=referral&utm_campaign=v1_2_release&utm_content=readme_cta"><img src="https://img.shields.io/badge/Add%20to%20Chrome%20--%20It%27s%20Free-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add to Chrome - It's Free" height="40"></a>
